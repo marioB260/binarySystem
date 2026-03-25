@@ -84,4 +84,4 @@ gcc main.c binary.c -o run
 
 ## Preview
 
-![Screenshot](screenshots/screen1.png)
+![Screenshot](Screenshots/screen1.png)
