@@ -1,5 +1,9 @@
 # binarySystem
 
+## Preview
+
+![Screenshot](Screenshots/screen1.png)
+
 ## Description
 
 A small CLI tool made in C that converts decimal numbers to binary and vice versa.
@@ -81,7 +85,3 @@ gcc main.c binary.c -o run
 ```bash
 ./run
 ```
-
-## Preview
-
-![Screenshot](Screenshots/screen1.png)
